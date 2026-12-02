@@ -11,8 +11,8 @@
 ---
 
 ### 🪐 About me
-- 🔭 Saat ini sedang mengerjakan: **Coming soon**
-- 🌱 Sedang mendalami: **Coming soon**
+- 🔭 Currently working on: **Coming soon**
+- 🌱 Studying into: **Coming soon**
 - 🤝 Open to collaboration: **Project *open-source* Education, Campus Research, or *hackathon***
 - 📫 Via Contact: **12410221@student.unklab.ac.id/mamahitsthaford@gmail.com**
 
