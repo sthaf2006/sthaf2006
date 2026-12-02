@@ -1,46 +1,28 @@
-<h1 align="center">Hi, I'm Sthaford Beim Mamahit👋</h1>
+# Hello, i'm Sthaford Beim Mamahit 👋
 
-<p align="center">
-  <b>Informatics Students - Technology Education Learner</b>
-</p>
-
-<p align="center">
-  <b>* <a href="https://www.linkedin.com/in/sthaford-beim-mamahit-92486640b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"></a>
-  * <a href="mailto:12410221@student.unklab.ac.id"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-  * <a href="https://instagram.com/sthfrd__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"></a> </b>
-</p>
-
+🎓 **Informatics Student** in **Universitas Klabat**
+💡 Interested in **EdTech (Education Technology)** — integrating computer science to create learning solutions that are interactive, accessible, and impactful.
 ---
 
-## 🎹 About Me
+### 🪐 About me
+- 🔭 Saat ini sedang mengerjakan: **Coming soon**
+- 🌱 Sedang mendalami: **Coming soon**
+- 🤝 Open to collaboration: **Project *open-source* Education, Campus Research, or *hackathon***
+- 📫 Via Contact: **12410221@student.unklab.ac.id/mamahitsthaford@gmail.com**
 
-## I am a **Informatics Student** at **Universitas Klabat**, Learning at the intersection of:
+### 🛠️ Bahasa & Tools yang Dipelajari
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,ts,py,figma,kotlin)](https://skillicons.dev)
 
-
-* **[Computer Science/Information Technology Education]**
-
-
-Quotes:
+### 📚 Fokus & Ketertarikan (EdTech)
+- 💻 **Interactive Learning Platforms:** Developing web/mobile applications to facilitate the teaching and learning process.
+- 🤖 **AI in Education:** Exploring the use of artificial intelligence as a personal learning assistant.
+- 📖 **Knowledge Sharing:** Documenting lecture notes and programming tutorials for fellow students.
 
 > *"Computer science is no more about computers than astronomy is about telescopes." (Edsger Dijkstra)*
 
----
+### 📊 Statistik GitHub
+![Statistik GitHub](https://vercel.apps[sthaf2006]&show_icons=true&theme=tokyonight&hide_border=true)
 
-
-## 🎓 Technology & Education  
-
-# **I learn anything**
-
-
-My main interests include:
-
-
-* **[Information Technology]**
-* **[Education Technology]**
-
-
-# I am currently exploring **[Information Technology in Education]**.
-
----
-
-## Comming Soon :>
+### 🌐 Mari Terhubung
+[![LinkedIn](https://shields.io)](https://linkedin.com[Sthaford_Beim_Mamahit])
+[![Instagram](https://shields.io)](https://instagram.com[sthfrd__])
