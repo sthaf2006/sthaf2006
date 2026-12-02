@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Sthaford Beim Mamahit👋</h1>
 
 <p align="center">
-  <b> 🎓 Informatics Student in * Universitas Klabat * - Technology Education Learner</b>
+  🎓 Informatics Student in **Universitas Klabat** - Technology Education Learner
 </p>
 
 <p align="center">
-  <b> 💡 Interested in * EdTech (Education Technology) * — integrating computer science to create learning solutions that are</b> interactive, accessible, and impactful.
+  💡 Interested in **EdTech (Education Technology)** — integrating computer science to create learning solutions that are interactive, accessible, and impactful.
 </p>
 
 <p align="center">
