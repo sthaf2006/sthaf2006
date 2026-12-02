@@ -1,17 +1,17 @@
 <h1 align="center">Hi, I'm Sthaford Beim Mamahit👋</h1>
 
 <p align="center">
-  🎓 Informatics Student in **Universitas Klabat** - Technology Education Learner
+  🎓 Informatics Student in *Universitas Klabat* - Technology Education Learner
 </p>
 
 <p align="center">
-  💡 Interested in **EdTech (Education Technology)** — integrating computer science to create learning solutions that are interactive, accessible, and impactful.
+  💡 Interested in EdTech (Education Technology) — integrating computer science to create learning solutions that are interactive, accessible, and impactful.
 </p>
 
 <p align="center">
-  <b>* <a href="https://www.linkedin.com/in/sthaford-beim-mamahit-92486640b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"></a>
-  * <a href="mailto:12410221@student.unklab.ac.id"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-  * <a href="https://instagram.com/sthfrd__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"></a> </b>
+  <b>- <a href="https://www.linkedin.com/in/sthaford-beim-mamahit-92486640b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"></a>
+  - <a href="mailto:12410221@student.unklab.ac.id"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
+  - <a href="https://instagram.com/sthfrd__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"></a> </b>
 </p>
 
 ---
