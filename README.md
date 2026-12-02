@@ -1,7 +1,8 @@
 # Hello, i'm Sthaford Beim Mamahit 👋
 
-🎓 **Informatics Student** in **Universitas Klabat**
-💡 Interested in **EdTech (Education Technology)** — integrating computer science to create learning solutions that are interactive, accessible, and impactful.
+###🎓 **Informatics Student** in **Universitas Klabat**
+
+###💡 Interested in **EdTech (Education Technology)** — integrating computer science to create learning solutions that are interactive, accessible, and impactful.
 ---
 
 ### 🪐 About me
