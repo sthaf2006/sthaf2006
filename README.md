@@ -90,3 +90,5 @@ INDONESIAN
 
 
 > *"Ilmu komputer tidak lebih berkaitan dengan komputer daripada astronomi dengan teleskop." (Edsger Dijkstra)*
+
+---
